@@ -1,4 +1,4 @@
-# UltraMobile - Modern E-Commerce Android App
+# UltraMobile - Modern M-Commerce Android App
 
 UltraMobile is a high-performance, dark-themed e-commerce application built with Java and Firebase. It features a sleek "Neon Dark" UI and robust shopping capabilities.
 
